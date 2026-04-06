@@ -1,0 +1,5 @@
+{
+  "name": "Catch the Star",
+  "description": "A fast-paced arcade game where you catch falling stars to score points. Don't let any star hit the ground!",
+  "requestFramePermissions": []
+}
